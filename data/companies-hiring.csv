@@ -1,184 +1,182 @@
 company,segment,open_engineering_roles,new_this_week,remote_roles,median_usd,profile_url
-"Elastic",enterprise,169,18,48,171850,https://matrixx-hiring-signals.pages.dev/companies/elastic/
-"Stripe",enterprise,157,11,14,216847,https://matrixx-hiring-signals.pages.dev/companies/stripe/
-"OpenAI",enterprise,337,9,11,355500,https://matrixx-hiring-signals.pages.dev/companies/openai/
-"ARQ",startup,17,9,0,,https://matrixx-hiring-signals.pages.dev/companies/arq/
-"Okta",enterprise,163,8,15,218500,https://matrixx-hiring-signals.pages.dev/companies/okta/
-"Snowflake",enterprise,157,8,17,285300,https://matrixx-hiring-signals.pages.dev/companies/snowflake/
-"MongoDB",enterprise,127,8,11,187000,https://matrixx-hiring-signals.pages.dev/companies/mongodb/
-"Metriport",startup,7,7,0,200000,https://matrixx-hiring-signals.pages.dev/companies/metriport/
-"Perplexity",enterprise,55,6,4,312500,https://matrixx-hiring-signals.pages.dev/companies/perplexity/
-"HappyRobot",startup,20,6,3,182500,https://matrixx-hiring-signals.pages.dev/companies/happyrobot/
-"Cloudflare",enterprise,147,5,11,230000,https://matrixx-hiring-signals.pages.dev/companies/cloudflare/
-"GitLab",enterprise,65,5,54,185630,https://matrixx-hiring-signals.pages.dev/companies/gitlab/
-"Robinhood",enterprise,60,5,0,257920,https://matrixx-hiring-signals.pages.dev/companies/robinhood/
-"Toast",enterprise,58,5,25,251000,https://matrixx-hiring-signals.pages.dev/companies/toast/
-"Brex",enterprise,60,4,57,262500,https://matrixx-hiring-signals.pages.dev/companies/brex/
-"Dropbox",enterprise,29,4,29,227700,https://matrixx-hiring-signals.pages.dev/companies/dropbox/
-"Instacart",enterprise,22,4,21,236250,https://matrixx-hiring-signals.pages.dev/companies/instacart/
-"ClickHouse",enterprise,113,3,100,196000,https://matrixx-hiring-signals.pages.dev/companies/clickhouse/
-"Celonis",enterprise,103,3,11,170000,https://matrixx-hiring-signals.pages.dev/companies/celonis/
-"Coinbase",enterprise,93,3,93,208125,https://matrixx-hiring-signals.pages.dev/companies/coinbase/
-"Pinterest",enterprise,62,3,35,286625,https://matrixx-hiring-signals.pages.dev/companies/pinterest/
-"Rocket Lab",enterprise,52,3,0,165000,https://matrixx-hiring-signals.pages.dev/companies/rocket-lab/
-"Supabase",enterprise,39,3,39,,https://matrixx-hiring-signals.pages.dev/companies/supabase/
-"Rubrik",enterprise,31,3,2,197500,https://matrixx-hiring-signals.pages.dev/companies/rubrik/
-"Klaviyo",enterprise,30,3,2,185000,https://matrixx-hiring-signals.pages.dev/companies/klaviyo/
-"Monzo",enterprise,17,3,12,,https://matrixx-hiring-signals.pages.dev/companies/monzo/
-"Faire",enterprise,15,3,15,232750,https://matrixx-hiring-signals.pages.dev/companies/faire/
-"Speak",startup,9,3,0,215000,https://matrixx-hiring-signals.pages.dev/companies/speak/
-"Prosper",startup,5,3,0,416000,https://matrixx-hiring-signals.pages.dev/companies/prosper/
-"Bolna AI",startup,3,3,0,,https://matrixx-hiring-signals.pages.dev/companies/bolna-ai/
-"Databricks",enterprise,283,2,83,216104,https://matrixx-hiring-signals.pages.dev/companies/databricks/
-"Anthropic",enterprise,213,2,11,402500,https://matrixx-hiring-signals.pages.dev/companies/anthropic/
-"Affirm",enterprise,113,2,113,183000,https://matrixx-hiring-signals.pages.dev/companies/affirm/
-"Harvey",enterprise,86,2,5,285500,https://matrixx-hiring-signals.pages.dev/companies/harvey/
-"Reddit",enterprise,77,2,76,260050,https://matrixx-hiring-signals.pages.dev/companies/reddit/
-"Samsara",enterprise,49,2,47,207425,https://matrixx-hiring-signals.pages.dev/companies/samsara/
-"Together AI",enterprise,37,2,6,245000,https://matrixx-hiring-signals.pages.dev/companies/together-ai/
-"Relativity Space",enterprise,35,2,1,163000,https://matrixx-hiring-signals.pages.dev/companies/relativity-space/
-"Twilio",enterprise,31,2,31,192510,https://matrixx-hiring-signals.pages.dev/companies/twilio/
-"Notion",enterprise,29,2,0,207500,https://matrixx-hiring-signals.pages.dev/companies/notion/
-"Vercel",enterprise,27,2,2,245000,https://matrixx-hiring-signals.pages.dev/companies/vercel/
-"Abnormal Security",enterprise,20,2,11,181850,https://matrixx-hiring-signals.pages.dev/companies/abnormal-security/
-"Hex",enterprise,14,2,7,251938,https://matrixx-hiring-signals.pages.dev/companies/hex/
-"Discord",enterprise,13,2,8,247500,https://matrixx-hiring-signals.pages.dev/companies/discord/
-"voize",startup,12,2,7,,https://matrixx-hiring-signals.pages.dev/companies/voize/
-"Checkr",startup,9,2,9,201500,https://matrixx-hiring-signals.pages.dev/companies/checkr/
-"Quindar",startup,9,2,0,157500,https://matrixx-hiring-signals.pages.dev/companies/quindar/
-"Tennr",startup,9,2,0,202500,https://matrixx-hiring-signals.pages.dev/companies/tennr/
-"AssemblyAI",startup,8,2,7,200000,https://matrixx-hiring-signals.pages.dev/companies/assemblyai/
-"Elyos AI",startup,2,2,0,,https://matrixx-hiring-signals.pages.dev/companies/elyos-ai/
-"Waymo",enterprise,100,1,3,263500,https://matrixx-hiring-signals.pages.dev/companies/waymo/
-"Fivetran",enterprise,61,1,18,210039,https://matrixx-hiring-signals.pages.dev/companies/fivetran/
-"Legora",startup,53,1,0,264000,https://matrixx-hiring-signals.pages.dev/companies/legora/
-"Airbnb",enterprise,46,1,44,238500,https://matrixx-hiring-signals.pages.dev/companies/airbnb/
-"Overview",startup,35,1,4,,https://matrixx-hiring-signals.pages.dev/companies/overview/
-"Temporal",enterprise,35,1,34,185900,https://matrixx-hiring-signals.pages.dev/companies/temporal/
-"Netskope",enterprise,34,1,1,180000,https://matrixx-hiring-signals.pages.dev/companies/netskope/
-"Datadog",enterprise,32,1,12,216000,https://matrixx-hiring-signals.pages.dev/companies/datadog/
-"Athelas",startup,31,1,2,205000,https://matrixx-hiring-signals.pages.dev/companies/athelas/
-"Gusto",enterprise,31,1,0,191250,https://matrixx-hiring-signals.pages.dev/companies/gusto/
-"Flexport",enterprise,25,1,9,,https://matrixx-hiring-signals.pages.dev/companies/flexport/
-"Astranis",startup,23,1,0,172500,https://matrixx-hiring-signals.pages.dev/companies/astranis/
-"Tailscale",enterprise,20,1,20,194500,https://matrixx-hiring-signals.pages.dev/companies/tailscale/
-"HUD",startup,19,1,0,165000,https://matrixx-hiring-signals.pages.dev/companies/hud/
-"Replit",enterprise,19,1,0,287500,https://matrixx-hiring-signals.pages.dev/companies/replit/
-"Mercury",enterprise,16,1,16,208750,https://matrixx-hiring-signals.pages.dev/companies/mercury/
-"Vanta",enterprise,16,1,16,229000,https://matrixx-hiring-signals.pages.dev/companies/vanta/
-"Encord",startup,15,1,0,205000,https://matrixx-hiring-signals.pages.dev/companies/encord/
-"Duolingo",enterprise,14,1,0,255000,https://matrixx-hiring-signals.pages.dev/companies/duolingo/
-"Taktile",startup,14,1,0,242500,https://matrixx-hiring-signals.pages.dev/companies/taktile/
-"LiteLLM",startup,12,1,1,230000,https://matrixx-hiring-signals.pages.dev/companies/litellm/
-"Zip",startup,12,1,0,202500,https://matrixx-hiring-signals.pages.dev/companies/zip/
-"Candid Health",startup,11,1,1,180000,https://matrixx-hiring-signals.pages.dev/companies/candid-health/
-"Squarespace",enterprise,10,1,2,238375,https://matrixx-hiring-signals.pages.dev/companies/squarespace/
-"Strava",enterprise,10,1,0,219250,https://matrixx-hiring-signals.pages.dev/companies/strava/
-"Eight Sleep",startup,8,1,1,195000,https://matrixx-hiring-signals.pages.dev/companies/eight-sleep/
-"Attentive",enterprise,7,1,1,260000,https://matrixx-hiring-signals.pages.dev/companies/attentive/
-"SigNoz",startup,7,1,6,185000,https://matrixx-hiring-signals.pages.dev/companies/signoz/
-"Snyk",enterprise,6,1,0,216000,https://matrixx-hiring-signals.pages.dev/companies/snyk/
-"Aleph",startup,5,1,5,170000,https://matrixx-hiring-signals.pages.dev/companies/aleph/
-"Multiply Labs",startup,5,1,0,202500,https://matrixx-hiring-signals.pages.dev/companies/multiply-labs/
-"Peloton",enterprise,5,1,1,166050,https://matrixx-hiring-signals.pages.dev/companies/peloton/
-"Salient",startup,5,1,0,250000,https://matrixx-hiring-signals.pages.dev/companies/salient/
-"Slash",startup,5,1,0,300000,https://matrixx-hiring-signals.pages.dev/companies/slash/
-"Double",startup,4,1,4,125000,https://matrixx-hiring-signals.pages.dev/companies/double/
-"Enode",startup,4,1,4,,https://matrixx-hiring-signals.pages.dev/companies/enode/
-"Eventual",startup,4,1,0,200000,https://matrixx-hiring-signals.pages.dev/companies/eventual/
-"Mach9",startup,4,1,0,197500,https://matrixx-hiring-signals.pages.dev/companies/mach9/
-"Conveo",startup,3,1,0,,https://matrixx-hiring-signals.pages.dev/companies/conveo/
-"PostHog",startup,3,1,2,,https://matrixx-hiring-signals.pages.dev/companies/posthog/
-"Fleek",startup,2,1,0,,https://matrixx-hiring-signals.pages.dev/companies/fleek/
-"LaunchDarkly",enterprise,2,1,2,230585,https://matrixx-hiring-signals.pages.dev/companies/launchdarkly/
-"Fours",startup,1,1,0,,https://matrixx-hiring-signals.pages.dev/companies/fours/
-"RevenueCat",startup,1,1,1,230000,https://matrixx-hiring-signals.pages.dev/companies/revenuecat/
-"Palantir",enterprise,145,0,0,167500,https://matrixx-hiring-signals.pages.dev/companies/palantir/
-"Applied Intuition",enterprise,134,0,0,200000,https://matrixx-hiring-signals.pages.dev/companies/applied-intuition/
-"Rippling",enterprise,115,0,3,,https://matrixx-hiring-signals.pages.dev/companies/rippling/
-"Verkada",enterprise,73,0,0,225000,https://matrixx-hiring-signals.pages.dev/companies/verkada/
-"Nuro",enterprise,68,0,1,242540,https://matrixx-hiring-signals.pages.dev/companies/nuro/
-"Scale AI",enterprise,63,0,1,247163,https://matrixx-hiring-signals.pages.dev/companies/scale-ai/
-"Grafana Labs",enterprise,59,0,59,192485,https://matrixx-hiring-signals.pages.dev/companies/grafana-labs/
+"Elastic",enterprise,179,29,54,171850,https://matrixx-hiring-signals.pages.dev/companies/elastic/
+"Snowflake",enterprise,167,23,23,283000,https://matrixx-hiring-signals.pages.dev/companies/snowflake/
+"OpenAI",enterprise,336,20,8,355500,https://matrixx-hiring-signals.pages.dev/companies/openai/
+"Affirm",enterprise,121,11,121,183000,https://matrixx-hiring-signals.pages.dev/companies/affirm/
+"Anthropic",enterprise,214,10,10,402500,https://matrixx-hiring-signals.pages.dev/companies/anthropic/
+"Okta",enterprise,164,10,13,213750,https://matrixx-hiring-signals.pages.dev/companies/okta/
+"Grafana Labs",enterprise,61,10,61,192485,https://matrixx-hiring-signals.pages.dev/companies/grafana-labs/
+"Cloudflare",enterprise,148,9,12,230000,https://matrixx-hiring-signals.pages.dev/companies/cloudflare/
+"Reddit",enterprise,83,9,80,260050,https://matrixx-hiring-signals.pages.dev/companies/reddit/
+"Verkada",enterprise,72,9,0,220000,https://matrixx-hiring-signals.pages.dev/companies/verkada/
+"MongoDB",enterprise,131,8,13,187000,https://matrixx-hiring-signals.pages.dev/companies/mongodb/
+"Twilio",enterprise,35,7,35,194760,https://matrixx-hiring-signals.pages.dev/companies/twilio/
+"Astro Mechanica",startup,11,7,1,187500,https://matrixx-hiring-signals.pages.dev/companies/astro-mechanica/
+"Coinbase",enterprise,92,6,92,208125,https://matrixx-hiring-signals.pages.dev/companies/coinbase/
+"Celonis",enterprise,89,6,7,170000,https://matrixx-hiring-signals.pages.dev/companies/celonis/
+"Harvey",enterprise,81,6,2,285500,https://matrixx-hiring-signals.pages.dev/companies/harvey/
+"Fivetran",enterprise,59,6,18,224336,https://matrixx-hiring-signals.pages.dev/companies/fivetran/
+"GitLab",enterprise,59,6,47,187200,https://matrixx-hiring-signals.pages.dev/companies/gitlab/
+"Spotify",enterprise,36,6,17,223489,https://matrixx-hiring-signals.pages.dev/companies/spotify/
+"Instacart",enterprise,25,6,24,236250,https://matrixx-hiring-signals.pages.dev/companies/instacart/
+"ClickHouse",enterprise,117,5,105,196000,https://matrixx-hiring-signals.pages.dev/companies/clickhouse/
+"Toast",enterprise,56,5,28,251000,https://matrixx-hiring-signals.pages.dev/companies/toast/
+"Vetcove",startup,7,5,7,170000,https://matrixx-hiring-signals.pages.dev/companies/vetcove/
+"Databricks",enterprise,249,4,73,216104,https://matrixx-hiring-signals.pages.dev/companies/databricks/
+"Stripe",enterprise,146,4,15,213050,https://matrixx-hiring-signals.pages.dev/companies/stripe/
+"Perplexity",enterprise,54,4,5,312500,https://matrixx-hiring-signals.pages.dev/companies/perplexity/
+"Rocket Lab",enterprise,53,4,0,165000,https://matrixx-hiring-signals.pages.dev/companies/rocket-lab/
+"Airbnb",enterprise,47,4,45,238500,https://matrixx-hiring-signals.pages.dev/companies/airbnb/
+"Supabase",enterprise,40,4,40,,https://matrixx-hiring-signals.pages.dev/companies/supabase/
+"Lyft",enterprise,31,4,1,166500,https://matrixx-hiring-signals.pages.dev/companies/lyft/
+"Hims & Hers",enterprise,20,4,13,213750,https://matrixx-hiring-signals.pages.dev/companies/hims-and-hers/
+"Faire",enterprise,19,4,19,274500,https://matrixx-hiring-signals.pages.dev/companies/faire/
+"Slash",startup,8,4,0,337500,https://matrixx-hiring-signals.pages.dev/companies/slash/
+"Method Financial",startup,4,4,3,,https://matrixx-hiring-signals.pages.dev/companies/method-financial/
+"Brex",enterprise,61,3,58,262500,https://matrixx-hiring-signals.pages.dev/companies/brex/
+"Plaid",enterprise,43,3,1,226800,https://matrixx-hiring-signals.pages.dev/companies/plaid/
+"Netskope",enterprise,37,3,1,184250,https://matrixx-hiring-signals.pages.dev/companies/netskope/
+"Klaviyo",enterprise,31,3,2,185000,https://matrixx-hiring-signals.pages.dev/companies/klaviyo/
+"Gusto",enterprise,30,3,0,204000,https://matrixx-hiring-signals.pages.dev/companies/gusto/
+"Dropbox",enterprise,29,3,29,227700,https://matrixx-hiring-signals.pages.dev/companies/dropbox/
+"Rubrik",enterprise,29,3,1,201600,https://matrixx-hiring-signals.pages.dev/companies/rubrik/
+"Strava",enterprise,13,3,0,219250,https://matrixx-hiring-signals.pages.dev/companies/strava/
+"Amplitude",enterprise,12,3,2,229500,https://matrixx-hiring-signals.pages.dev/companies/amplitude/
+"PagerDuty",enterprise,10,3,1,240150,https://matrixx-hiring-signals.pages.dev/companies/pagerduty/
+"Applied Intuition",enterprise,132,2,0,200000,https://matrixx-hiring-signals.pages.dev/companies/applied-intuition/
+"Waymo",enterprise,92,2,3,238000,https://matrixx-hiring-signals.pages.dev/companies/waymo/
+"Robinhood",enterprise,61,2,0,257920,https://matrixx-hiring-signals.pages.dev/companies/robinhood/
+"Pinterest",enterprise,54,2,31,286625,https://matrixx-hiring-signals.pages.dev/companies/pinterest/
+"Temporal",enterprise,36,2,35,203830,https://matrixx-hiring-signals.pages.dev/companies/temporal/
+"Datadog",enterprise,35,2,13,216000,https://matrixx-hiring-signals.pages.dev/companies/datadog/
+"Alpaca",startup,33,2,33,,https://matrixx-hiring-signals.pages.dev/companies/alpaca/
+"Notion",enterprise,30,2,0,200000,https://matrixx-hiring-signals.pages.dev/companies/notion/
+"Mercury",enterprise,17,2,17,225800,https://matrixx-hiring-signals.pages.dev/companies/mercury/
+"AssemblyAI",startup,9,2,6,200000,https://matrixx-hiring-signals.pages.dev/companies/assemblyai/
+"Checkr",startup,8,2,8,206750,https://matrixx-hiring-signals.pages.dev/companies/checkr/
+"Poshmark",enterprise,8,2,0,170282,https://matrixx-hiring-signals.pages.dev/companies/poshmark/
+"Snyk",enterprise,8,2,0,207495,https://matrixx-hiring-signals.pages.dev/companies/snyk/
+"Carta",enterprise,7,2,0,520000,https://matrixx-hiring-signals.pages.dev/companies/carta/
+"Multiply Labs",startup,7,2,0,190000,https://matrixx-hiring-signals.pages.dev/companies/multiply-labs/
+"Airbyte",enterprise,4,2,0,215500,https://matrixx-hiring-signals.pages.dev/companies/airbyte/
+"Glimpse",startup,4,2,0,175000,https://matrixx-hiring-signals.pages.dev/companies/glimpse/
+"Finni Health",startup,2,2,2,157500,https://matrixx-hiring-signals.pages.dev/companies/finni-health/
+"Rippling",enterprise,112,1,2,,https://matrixx-hiring-signals.pages.dev/companies/rippling/
+"Scale AI",enterprise,62,1,1,243000,https://matrixx-hiring-signals.pages.dev/companies/scale-ai/
+"Together AI",enterprise,36,1,7,245000,https://matrixx-hiring-signals.pages.dev/companies/together-ai/
+"Relativity Space",enterprise,35,1,1,163000,https://matrixx-hiring-signals.pages.dev/companies/relativity-space/
+"Overview",startup,33,1,5,,https://matrixx-hiring-signals.pages.dev/companies/overview/
+"Chime",enterprise,24,1,0,202000,https://matrixx-hiring-signals.pages.dev/companies/chime/
+"Flexport",enterprise,24,1,10,,https://matrixx-hiring-signals.pages.dev/companies/flexport/
+"Figma",enterprise,23,1,2,264500,https://matrixx-hiring-signals.pages.dev/companies/figma/
+"Oscar Health",enterprise,22,1,3,208708,https://matrixx-hiring-signals.pages.dev/companies/oscar-health/
+"May Mobility",startup,16,1,8,172500,https://matrixx-hiring-signals.pages.dev/companies/may-mobility/
+"Array Labs",startup,15,1,0,200000,https://matrixx-hiring-signals.pages.dev/companies/array-labs/
+"Duolingo",enterprise,15,1,0,255000,https://matrixx-hiring-signals.pages.dev/companies/duolingo/
+"Nourish",startup,15,1,6,,https://matrixx-hiring-signals.pages.dev/companies/nourish/
+"Taktile",startup,15,1,0,242500,https://matrixx-hiring-signals.pages.dev/companies/taktile/
+"Confido",startup,14,1,0,242500,https://matrixx-hiring-signals.pages.dev/companies/confido/
+"Hex",enterprise,14,1,7,251938,https://matrixx-hiring-signals.pages.dev/companies/hex/
+"Modal",enterprise,14,1,0,231250,https://matrixx-hiring-signals.pages.dev/companies/modal/
+"Podium",startup,12,1,8,,https://matrixx-hiring-signals.pages.dev/companies/podium/
+"Reducto",startup,11,1,0,250000,https://matrixx-hiring-signals.pages.dev/companies/reducto/
+"voize",startup,11,1,6,,https://matrixx-hiring-signals.pages.dev/companies/voize/
+"Weave",startup,9,1,0,175000,https://matrixx-hiring-signals.pages.dev/companies/weave/
+"Vector (Ashby)",startup,8,1,1,200000,https://matrixx-hiring-signals.pages.dev/companies/vector-ashby/
+"Ambient.ai",startup,7,1,0,186500,https://matrixx-hiring-signals.pages.dev/companies/ambient-ai/
+"Attentive",enterprise,7,1,1,240000,https://matrixx-hiring-signals.pages.dev/companies/attentive/
+"Vector (Greenhouse)",startup,7,1,0,210250,https://matrixx-hiring-signals.pages.dev/companies/vector-greenhouse/
+"Pave",startup,6,1,0,395200,https://matrixx-hiring-signals.pages.dev/companies/pave/
+"Mixpanel",enterprise,5,1,1,250750,https://matrixx-hiring-signals.pages.dev/companies/mixpanel/
+"Stream",startup,5,1,0,,https://matrixx-hiring-signals.pages.dev/companies/stream/
+"Harper",startup,4,1,0,210000,https://matrixx-hiring-signals.pages.dev/companies/harper/
+"Numeral",startup,3,1,0,237500,https://matrixx-hiring-signals.pages.dev/companies/numeral/
+"Recall.ai",startup,3,1,0,215000,https://matrixx-hiring-signals.pages.dev/companies/recall-ai/
+"Rescale",startup,3,1,3,137000,https://matrixx-hiring-signals.pages.dev/companies/rescale/
+"Zapier",enterprise,3,1,3,217700,https://matrixx-hiring-signals.pages.dev/companies/zapier/
+"Decoda Health",startup,2,1,0,,https://matrixx-hiring-signals.pages.dev/companies/decoda-health/
+"Kivo Health",startup,2,1,0,195000,https://matrixx-hiring-signals.pages.dev/companies/kivo-health/
+"LaunchDarkly",enterprise,2,1,2,244598,https://matrixx-hiring-signals.pages.dev/companies/launchdarkly/
+"RevenueCat",startup,2,1,2,230000,https://matrixx-hiring-signals.pages.dev/companies/revenuecat/
+"Tempo",startup,2,1,0,132500,https://matrixx-hiring-signals.pages.dev/companies/tempo/
+"Xendit",startup,2,1,0,,https://matrixx-hiring-signals.pages.dev/companies/xendit/
+"Meru Health",startup,1,1,0,,https://matrixx-hiring-signals.pages.dev/companies/meru-health/
+"Mintlify",startup,1,1,0,227500,https://matrixx-hiring-signals.pages.dev/companies/mintlify/
+"Sendbird",startup,1,1,0,,https://matrixx-hiring-signals.pages.dev/companies/sendbird/
+"Palantir",enterprise,147,0,0,167500,https://matrixx-hiring-signals.pages.dev/companies/palantir/
+"Nuro",enterprise,63,0,1,242540,https://matrixx-hiring-signals.pages.dev/companies/nuro/
+"Legora",startup,49,0,0,263750,https://matrixx-hiring-signals.pages.dev/companies/legora/
+"Samsara",enterprise,45,0,43,207500,https://matrixx-hiring-signals.pages.dev/companies/samsara/
 "Spur (Ashby)",startup,45,0,8,187500,https://matrixx-hiring-signals.pages.dev/companies/spur-ashby/
-"Plaid",enterprise,43,0,1,226800,https://matrixx-hiring-signals.pages.dev/companies/plaid/
-"Asana",enterprise,35,0,0,323500,https://matrixx-hiring-signals.pages.dev/companies/asana/
-"Ramp",enterprise,35,0,5,251000,https://matrixx-hiring-signals.pages.dev/companies/ramp/
-"Cohere",enterprise,34,0,22,255000,https://matrixx-hiring-signals.pages.dev/companies/cohere/
-"Alpaca",startup,32,0,32,,https://matrixx-hiring-signals.pages.dev/companies/alpaca/
-"Lyft",enterprise,31,0,1,166500,https://matrixx-hiring-signals.pages.dev/companies/lyft/
-"Vector (Greenhouse)",startup,31,0,5,222500,https://matrixx-hiring-signals.pages.dev/companies/vector-greenhouse/
-"Spotify",enterprise,29,0,13,276244,https://matrixx-hiring-signals.pages.dev/companies/spotify/
-"Sentry",enterprise,27,0,0,307500,https://matrixx-hiring-signals.pages.dev/companies/sentry/
-"Chime",enterprise,26,0,0,202000,https://matrixx-hiring-signals.pages.dev/companies/chime/
-"ElevenLabs",enterprise,26,0,26,,https://matrixx-hiring-signals.pages.dev/companies/elevenlabs/
+"Asana",enterprise,34,0,0,294250,https://matrixx-hiring-signals.pages.dev/companies/asana/
+"Ramp",enterprise,34,0,5,253000,https://matrixx-hiring-signals.pages.dev/companies/ramp/
+"Vector (Greenhouse)",startup,30,0,5,222500,https://matrixx-hiring-signals.pages.dev/companies/vector-greenhouse-2/
+"Athelas",startup,29,0,1,205000,https://matrixx-hiring-signals.pages.dev/companies/athelas/
+"Vercel",enterprise,27,0,2,245000,https://matrixx-hiring-signals.pages.dev/companies/vercel/
+"Cohere",enterprise,26,0,15,258750,https://matrixx-hiring-signals.pages.dev/companies/cohere/
+"Sentry",enterprise,26,0,0,307500,https://matrixx-hiring-signals.pages.dev/companies/sentry/
 "Tailor",startup,26,0,3,150000,https://matrixx-hiring-signals.pages.dev/companies/tailor/
-"Figma",enterprise,24,0,2,270250,https://matrixx-hiring-signals.pages.dev/companies/figma/
-"Oscar Health",enterprise,21,0,3,208708,https://matrixx-hiring-signals.pages.dev/companies/oscar-health/
-"Hims & Hers",enterprise,20,0,14,213750,https://matrixx-hiring-signals.pages.dev/companies/hims-and-hers/
-"May Mobility",startup,18,0,9,165000,https://matrixx-hiring-signals.pages.dev/companies/may-mobility/
+"ElevenLabs",enterprise,23,0,23,,https://matrixx-hiring-signals.pages.dev/companies/elevenlabs/
+"Astranis",startup,22,0,0,162500,https://matrixx-hiring-signals.pages.dev/companies/astranis/
+"HappyRobot",startup,20,0,3,182500,https://matrixx-hiring-signals.pages.dev/companies/happyrobot/
+"HUD",startup,19,0,0,165000,https://matrixx-hiring-signals.pages.dev/companies/hud/
+"Replit",enterprise,18,0,0,287500,https://matrixx-hiring-signals.pages.dev/companies/replit/
+"Tailscale",enterprise,18,0,18,194500,https://matrixx-hiring-signals.pages.dev/companies/tailscale/
+"ARQ",startup,17,0,0,,https://matrixx-hiring-signals.pages.dev/companies/arq/
+"Monzo",enterprise,17,0,12,,https://matrixx-hiring-signals.pages.dev/companies/monzo/
 "Ro",enterprise,17,0,0,212650,https://matrixx-hiring-signals.pages.dev/companies/ro/
 "Contentful",enterprise,16,0,0,132425,https://matrixx-hiring-signals.pages.dev/companies/contentful/
 "Retool",enterprise,16,0,0,234900,https://matrixx-hiring-signals.pages.dev/companies/retool/
-"Array Labs",startup,14,0,0,200000,https://matrixx-hiring-signals.pages.dev/companies/array-labs/
-"Cursor",enterprise,14,0,3,282500,https://matrixx-hiring-signals.pages.dev/companies/cursor/
-"Nourish",startup,14,0,6,,https://matrixx-hiring-signals.pages.dev/companies/nourish/
-"Confido",startup,13,0,0,240000,https://matrixx-hiring-signals.pages.dev/companies/confido/
+"Vanta",enterprise,14,0,13,236000,https://matrixx-hiring-signals.pages.dev/companies/vanta/
+"Discord",enterprise,13,0,8,247500,https://matrixx-hiring-signals.pages.dev/companies/discord/
+"Encord",startup,13,0,0,,https://matrixx-hiring-signals.pages.dev/companies/encord/
 "Giga",startup,13,0,0,277500,https://matrixx-hiring-signals.pages.dev/companies/giga/
-"Modal",enterprise,13,0,0,231250,https://matrixx-hiring-signals.pages.dev/companies/modal/
-"Amplitude",enterprise,12,0,2,229500,https://matrixx-hiring-signals.pages.dev/companies/amplitude/
-"Roboflow",startup,12,0,11,180000,https://matrixx-hiring-signals.pages.dev/companies/roboflow/
+"LiteLLM",startup,12,0,1,230000,https://matrixx-hiring-signals.pages.dev/companies/litellm/
+"Zip",startup,12,0,0,202500,https://matrixx-hiring-signals.pages.dev/companies/zip/
 "Adaptyv",startup,11,0,0,,https://matrixx-hiring-signals.pages.dev/companies/adaptyv/
 "AiPrise",startup,11,0,0,207500,https://matrixx-hiring-signals.pages.dev/companies/aiprise/
-"Podium",startup,11,0,7,,https://matrixx-hiring-signals.pages.dev/companies/podium/
-"Deepgram",startup,10,0,7,227750,https://matrixx-hiring-signals.pages.dev/companies/deepgram/
-"Gemini",enterprise,10,0,6,170000,https://matrixx-hiring-signals.pages.dev/companies/gemini/
+"Roboflow",startup,11,0,9,180000,https://matrixx-hiring-signals.pages.dev/companies/roboflow/
+"Candid Health",startup,10,0,1,209500,https://matrixx-hiring-signals.pages.dev/companies/candid-health/
 "Kalshi",startup,10,0,0,175000,https://matrixx-hiring-signals.pages.dev/companies/kalshi/
 "Nextdoor",enterprise,10,0,7,212500,https://matrixx-hiring-signals.pages.dev/companies/nextdoor/
-"Reducto",startup,10,0,0,250000,https://matrixx-hiring-signals.pages.dev/companies/reducto/
 "Webflow",enterprise,10,0,10,247375,https://matrixx-hiring-signals.pages.dev/companies/webflow/
 "Benchling",enterprise,9,0,0,203963,https://matrixx-hiring-signals.pages.dev/companies/benchling/
 "CircuitHub",startup,9,0,7,140000,https://matrixx-hiring-signals.pages.dev/companies/circuithub/
-"Drata",enterprise,9,0,0,204750,https://matrixx-hiring-signals.pages.dev/companies/drata/
+"Deepgram",startup,9,0,6,234000,https://matrixx-hiring-signals.pages.dev/companies/deepgram/
 "Fieldguide",startup,9,0,3,222500,https://matrixx-hiring-signals.pages.dev/companies/fieldguide/
-"Poshmark",enterprise,9,0,0,170282,https://matrixx-hiring-signals.pages.dev/companies/poshmark/
-"Gecko Robotics",startup,8,0,0,209000,https://matrixx-hiring-signals.pages.dev/companies/gecko-robotics/
+"Quindar",startup,9,0,0,165000,https://matrixx-hiring-signals.pages.dev/companies/quindar/
+"Speak",startup,9,0,0,215000,https://matrixx-hiring-signals.pages.dev/companies/speak/
+"Squarespace",enterprise,9,0,1,238375,https://matrixx-hiring-signals.pages.dev/companies/squarespace/
+"Tennr",startup,9,0,0,202500,https://matrixx-hiring-signals.pages.dev/companies/tennr/
+"Eight Sleep",startup,8,0,1,195000,https://matrixx-hiring-signals.pages.dev/companies/eight-sleep/
 "Hugging Face",enterprise,8,0,8,,https://matrixx-hiring-signals.pages.dev/companies/hugging-face/
 "Linear",enterprise,8,0,8,244750,https://matrixx-hiring-signals.pages.dev/companies/linear/
 "Luminai",startup,8,0,0,220000,https://matrixx-hiring-signals.pages.dev/companies/luminai/
-"Rootly",startup,8,0,0,,https://matrixx-hiring-signals.pages.dev/companies/rootly/
 "Shepherd",startup,8,0,0,285000,https://matrixx-hiring-signals.pages.dev/companies/shepherd/
-"Weave",startup,8,0,0,175000,https://matrixx-hiring-signals.pages.dev/companies/weave/
 "AfterQuery",startup,7,0,0,275000,https://matrixx-hiring-signals.pages.dev/companies/afterquery/
 "Algolia",startup,7,0,7,,https://matrixx-hiring-signals.pages.dev/companies/algolia/
 "Broccoli AI",startup,7,0,0,247500,https://matrixx-hiring-signals.pages.dev/companies/broccoli-ai/
-"PagerDuty",enterprise,7,0,1,240150,https://matrixx-hiring-signals.pages.dev/companies/pagerduty/
-"Patreon",enterprise,7,0,2,265000,https://matrixx-hiring-signals.pages.dev/companies/patreon/
+"Gecko Robotics",startup,7,0,0,193000,https://matrixx-hiring-signals.pages.dev/companies/gecko-robotics/
+"Metriport",startup,7,0,0,200000,https://matrixx-hiring-signals.pages.dev/companies/metriport/
 "Retell AI",startup,7,0,0,250000,https://matrixx-hiring-signals.pages.dev/companies/retell-ai/
-"Vector (Greenhouse)",startup,7,0,0,210250,https://matrixx-hiring-signals.pages.dev/companies/vector-greenhouse-2/
-"Vector (Ashby)",startup,7,0,1,205000,https://matrixx-hiring-signals.pages.dev/companies/vector-ashby/
-"Vetcove",startup,7,0,7,170000,https://matrixx-hiring-signals.pages.dev/companies/vetcove/
+"Rootly",startup,7,0,0,,https://matrixx-hiring-signals.pages.dev/companies/rootly/
+"SigNoz",startup,7,0,6,185000,https://matrixx-hiring-signals.pages.dev/companies/signoz/
 "Adalat AI",startup,6,0,0,,https://matrixx-hiring-signals.pages.dev/companies/adalat-ai/
-"Ambient.ai",startup,6,0,0,186500,https://matrixx-hiring-signals.pages.dev/companies/ambient-ai/
-"Astro Mechanica",startup,6,0,0,197500,https://matrixx-hiring-signals.pages.dev/companies/astro-mechanica/
 "Campfire",startup,6,0,0,207500,https://matrixx-hiring-signals.pages.dev/companies/campfire/
-"Carta",enterprise,6,0,0,520000,https://matrixx-hiring-signals.pages.dev/companies/carta/
 "Curri",startup,6,0,6,200000,https://matrixx-hiring-signals.pages.dev/companies/curri/
 "Gridware",startup,6,0,0,228750,https://matrixx-hiring-signals.pages.dev/companies/gridware/
 "Human Archive",startup,6,0,0,150000,https://matrixx-hiring-signals.pages.dev/companies/human-archive/
 "Instawork",startup,6,0,0,220000,https://matrixx-hiring-signals.pages.dev/companies/instawork/
-"Juicebox",startup,6,0,0,251250,https://matrixx-hiring-signals.pages.dev/companies/juicebox/
-"Nox Metals",startup,6,0,0,154750,https://matrixx-hiring-signals.pages.dev/companies/nox-metals/
-"Pave",startup,6,0,0,395200,https://matrixx-hiring-signals.pages.dev/companies/pave/
+"Juicebox",startup,6,0,0,256250,https://matrixx-hiring-signals.pages.dev/companies/juicebox/
+"Patreon",enterprise,6,0,1,287000,https://matrixx-hiring-signals.pages.dev/companies/patreon/
 "PointOne",startup,6,0,0,183750,https://matrixx-hiring-signals.pages.dev/companies/pointone/
 "Pulse",startup,6,0,0,175000,https://matrixx-hiring-signals.pages.dev/companies/pulse/
 "Skyways",startup,6,0,0,167500,https://matrixx-hiring-signals.pages.dev/companies/skyways/
 "Spellbrush",startup,6,0,1,,https://matrixx-hiring-signals.pages.dev/companies/spellbrush/
 "SpruceID",startup,6,0,6,161250,https://matrixx-hiring-signals.pages.dev/companies/spruceid/
-"StockX",enterprise,6,0,1,187500,https://matrixx-hiring-signals.pages.dev/companies/stockx/
 "Wordware",startup,6,0,0,210000,https://matrixx-hiring-signals.pages.dev/companies/wordware/
 "9 Mothers",startup,5,0,0,175000,https://matrixx-hiring-signals.pages.dev/companies/9-mothers/
-"Airbyte",enterprise,5,0,0,215500,https://matrixx-hiring-signals.pages.dev/companies/airbyte/
+"Aleph",startup,5,0,5,170000,https://matrixx-hiring-signals.pages.dev/companies/aleph/
 "Auctor",startup,5,0,0,232500,https://matrixx-hiring-signals.pages.dev/companies/auctor/
 "Blissway",startup,5,0,0,167500,https://matrixx-hiring-signals.pages.dev/companies/blissway/
 "Camber",startup,5,0,0,205000,https://matrixx-hiring-signals.pages.dev/companies/camber/
@@ -188,93 +186,94 @@ company,segment,open_engineering_roles,new_this_week,remote_roles,median_usd,pro
 "Icarus",startup,5,0,0,130000,https://matrixx-hiring-signals.pages.dev/companies/icarus/
 "Mercura",startup,5,0,0,,https://matrixx-hiring-signals.pages.dev/companies/mercura/
 "Meticulous",startup,5,0,0,300000,https://matrixx-hiring-signals.pages.dev/companies/meticulous/
-"Mixpanel",enterprise,5,0,2,250750,https://matrixx-hiring-signals.pages.dev/companies/mixpanel/
 "Nash",startup,5,0,3,,https://matrixx-hiring-signals.pages.dev/companies/nash/
 "Outreach",enterprise,5,0,4,122500,https://matrixx-hiring-signals.pages.dev/companies/outreach/
 "Outset",startup,5,0,0,230000,https://matrixx-hiring-signals.pages.dev/companies/outset/
-"Prodigal",startup,5,0,0,,https://matrixx-hiring-signals.pages.dev/companies/prodigal/
+"Prosper",startup,5,0,0,416000,https://matrixx-hiring-signals.pages.dev/companies/prosper/
 "Pylon",startup,5,0,0,230000,https://matrixx-hiring-signals.pages.dev/companies/pylon/
-"Rescale",startup,5,0,5,137000,https://matrixx-hiring-signals.pages.dev/companies/rescale/
 "SalesPatriot",startup,5,0,0,117500,https://matrixx-hiring-signals.pages.dev/companies/salespatriot/
+"Salient",startup,5,0,0,250000,https://matrixx-hiring-signals.pages.dev/companies/salient/
 "Santé",startup,5,0,0,255000,https://matrixx-hiring-signals.pages.dev/companies/sante/
 "Tavus",startup,5,0,1,205000,https://matrixx-hiring-signals.pages.dev/companies/tavus/
-"Vitalize",startup,5,0,0,235000,https://matrixx-hiring-signals.pages.dev/companies/vitalize/
 "Yuma AI",startup,5,0,0,,https://matrixx-hiring-signals.pages.dev/companies/yuma-ai/
 "Ziina",startup,5,0,0,,https://matrixx-hiring-signals.pages.dev/companies/ziina/
 "Aurelian",startup,4,0,0,162500,https://matrixx-hiring-signals.pages.dev/companies/aurelian/
 "Axle Health",startup,4,0,0,185000,https://matrixx-hiring-signals.pages.dev/companies/axle-health/
 "BioRender",startup,4,0,4,,https://matrixx-hiring-signals.pages.dev/companies/biorender/
-"CaptivateIQ",startup,4,0,4,239474,https://matrixx-hiring-signals.pages.dev/companies/captivateiq/
 "Casca",startup,4,0,0,211250,https://matrixx-hiring-signals.pages.dev/companies/casca/
 "Clarion",startup,4,0,0,181250,https://matrixx-hiring-signals.pages.dev/companies/clarion/
-"Collectly",startup,4,0,4,110500,https://matrixx-hiring-signals.pages.dev/companies/collectly/
+"Double",startup,4,0,4,125000,https://matrixx-hiring-signals.pages.dev/companies/double/
 "Ello",startup,4,0,0,201250,https://matrixx-hiring-signals.pages.dev/companies/ello/
-"Glimpse",startup,4,0,0,198750,https://matrixx-hiring-signals.pages.dev/companies/glimpse/
-"Human Interest",startup,4,0,4,210000,https://matrixx-hiring-signals.pages.dev/companies/human-interest/
+"Enode",startup,4,0,4,,https://matrixx-hiring-signals.pages.dev/companies/enode/
+"Eventual",startup,4,0,0,200000,https://matrixx-hiring-signals.pages.dev/companies/eventual/
 "Ironclad",startup,4,0,0,218750,https://matrixx-hiring-signals.pages.dev/companies/ironclad/
 "Kastle",startup,4,0,0,256250,https://matrixx-hiring-signals.pages.dev/companies/kastle/
 "Lucis",startup,4,0,0,,https://matrixx-hiring-signals.pages.dev/companies/lucis/
+"Mach9",startup,4,0,0,197500,https://matrixx-hiring-signals.pages.dev/companies/mach9/
 "Mashgin",startup,4,0,0,196250,https://matrixx-hiring-signals.pages.dev/companies/mashgin/
-"Method Financial",startup,4,0,3,,https://matrixx-hiring-signals.pages.dev/companies/method-financial/
 "Middesk",startup,4,0,0,194500,https://matrixx-hiring-signals.pages.dev/companies/middesk/
-"Numeral",startup,4,0,1,237500,https://matrixx-hiring-signals.pages.dev/companies/numeral/
+"Nox Metals",startup,4,0,0,200000,https://matrixx-hiring-signals.pages.dev/companies/nox-metals/
 "Padlet",startup,4,0,0,,https://matrixx-hiring-signals.pages.dev/companies/padlet/
 "Pinecone",enterprise,4,0,1,230000,https://matrixx-hiring-signals.pages.dev/companies/pinecone/
 "Prolific",startup,4,0,4,,https://matrixx-hiring-signals.pages.dev/companies/prolific/
 "Promise",startup,4,0,0,198750,https://matrixx-hiring-signals.pages.dev/companies/promise/
 "Pump.co",startup,4,0,0,,https://matrixx-hiring-signals.pages.dev/companies/pump-co/
-"Stream",startup,4,0,0,,https://matrixx-hiring-signals.pages.dev/companies/stream/
+"StockX",enterprise,4,0,0,125000,https://matrixx-hiring-signals.pages.dev/companies/stockx/
 "Tamarind Bio",startup,4,0,0,,https://matrixx-hiring-signals.pages.dev/companies/tamarind-bio/
 "Titan",startup,4,0,0,212500,https://matrixx-hiring-signals.pages.dev/companies/titan/
 "Trellis AI",startup,4,0,0,178250,https://matrixx-hiring-signals.pages.dev/companies/trellis-ai/
 "Triomics",startup,4,0,0,,https://matrixx-hiring-signals.pages.dev/companies/triomics/
 "Verse Medical",startup,4,0,0,167500,https://matrixx-hiring-signals.pages.dev/companies/verse-medical/
+"Vitalize",startup,4,0,0,235000,https://matrixx-hiring-signals.pages.dev/companies/vitalize/
 "Vooma",startup,4,0,0,150000,https://matrixx-hiring-signals.pages.dev/companies/vooma/
 "Agave",startup,3,0,1,230000,https://matrixx-hiring-signals.pages.dev/companies/agave/
-"Anima",startup,3,0,1,,https://matrixx-hiring-signals.pages.dev/companies/anima/
 "Atlas",startup,3,0,0,172500,https://matrixx-hiring-signals.pages.dev/companies/atlas/
 "AtoB",startup,3,0,0,170000,https://matrixx-hiring-signals.pages.dev/companies/atob/
 "authzed",startup,3,0,3,171250,https://matrixx-hiring-signals.pages.dev/companies/authzed/
 "Avoca",startup,3,0,0,230000,https://matrixx-hiring-signals.pages.dev/companies/avoca/
 "Axle",startup,3,0,0,187500,https://matrixx-hiring-signals.pages.dev/companies/axle/
 "Bland AI",startup,3,0,0,220000,https://matrixx-hiring-signals.pages.dev/companies/bland-ai/
+"Bolna AI",startup,3,0,0,,https://matrixx-hiring-signals.pages.dev/companies/bolna-ai/
 "Charge Robotics",startup,3,0,0,187500,https://matrixx-hiring-signals.pages.dev/companies/charge-robotics/
 "Cinder",startup,3,0,0,257500,https://matrixx-hiring-signals.pages.dev/companies/cinder/
+"Collectly",startup,3,0,3,125000,https://matrixx-hiring-signals.pages.dev/companies/collectly/
 "Community Phone Company",startup,3,0,3,,https://matrixx-hiring-signals.pages.dev/companies/community-phone-company/
-"Dynamo AI",startup,3,0,2,,https://matrixx-hiring-signals.pages.dev/companies/dynamo-ai/
+"Conveo",startup,3,0,0,,https://matrixx-hiring-signals.pages.dev/companies/conveo/
 "Garage",startup,3,0,0,200000,https://matrixx-hiring-signals.pages.dev/companies/garage/
-"Harper",startup,3,0,0,210000,https://matrixx-hiring-signals.pages.dev/companies/harper/
+"Human Interest",startup,3,0,3,210000,https://matrixx-hiring-signals.pages.dev/companies/human-interest/
 "Infisical",startup,3,0,3,,https://matrixx-hiring-signals.pages.dev/companies/infisical/
 "Inkeep",startup,3,0,0,215000,https://matrixx-hiring-signals.pages.dev/companies/inkeep/
+"Just Appraised",startup,3,0,3,,https://matrixx-hiring-signals.pages.dev/companies/just-appraised/
 "Kobalt Labs",startup,3,0,0,250000,https://matrixx-hiring-signals.pages.dev/companies/kobalt-labs/
 "Latent",startup,3,0,1,250000,https://matrixx-hiring-signals.pages.dev/companies/latent/
 "Novig",startup,3,0,0,230000,https://matrixx-hiring-signals.pages.dev/companies/novig/
 "Paces",startup,3,0,0,185000,https://matrixx-hiring-signals.pages.dev/companies/paces/
+"Peloton",enterprise,3,0,1,159650,https://matrixx-hiring-signals.pages.dev/companies/peloton/
+"PostHog",startup,3,0,2,,https://matrixx-hiring-signals.pages.dev/companies/posthog/
 "Prelim",startup,3,0,3,220000,https://matrixx-hiring-signals.pages.dev/companies/prelim/
+"Prodigal",startup,3,0,0,,https://matrixx-hiring-signals.pages.dev/companies/prodigal/
 "Runway",enterprise,3,0,3,217500,https://matrixx-hiring-signals.pages.dev/companies/runway/
-"Serif Health",startup,3,0,3,180000,https://matrixx-hiring-signals.pages.dev/companies/serif-health/
 "Strada",startup,3,0,0,160000,https://matrixx-hiring-signals.pages.dev/companies/strada/
 "telli",startup,3,0,0,,https://matrixx-hiring-signals.pages.dev/companies/telli/
 "Usul",startup,3,0,0,200000,https://matrixx-hiring-signals.pages.dev/companies/usul/
 "Within",startup,3,0,0,220500,https://matrixx-hiring-signals.pages.dev/companies/within/
 "Abacum",startup,2,0,0,,https://matrixx-hiring-signals.pages.dev/companies/abacum/
-"Albedo",startup,2,0,0,149301,https://matrixx-hiring-signals.pages.dev/companies/albedo/
-"Alex",startup,2,0,0,150000,https://matrixx-hiring-signals.pages.dev/companies/alex/
+"Anima",startup,2,0,1,,https://matrixx-hiring-signals.pages.dev/companies/anima/
 "Apollo",startup,2,0,2,207250,https://matrixx-hiring-signals.pages.dev/companies/apollo/
 "Arini",startup,2,0,0,185000,https://matrixx-hiring-signals.pages.dev/companies/arini/
 "Bitmovin",startup,2,0,1,,https://matrixx-hiring-signals.pages.dev/companies/bitmovin/
 "Bunkerhill Health",startup,2,0,0,250000,https://matrixx-hiring-signals.pages.dev/companies/bunkerhill-health/
 "bunq",enterprise,2,0,0,,https://matrixx-hiring-signals.pages.dev/companies/bunq/
-"Calendly",enterprise,2,0,2,282643,https://matrixx-hiring-signals.pages.dev/companies/calendly/
 "Cambio",startup,2,0,0,,https://matrixx-hiring-signals.pages.dev/companies/cambio/
 "Castle",startup,2,0,0,121500,https://matrixx-hiring-signals.pages.dev/companies/castle/
 "ClaimSorted",startup,2,0,0,180000,https://matrixx-hiring-signals.pages.dev/companies/claimsorted/
-"Cockroach Labs",enterprise,2,0,2,153775,https://matrixx-hiring-signals.pages.dev/companies/cockroach-labs/
 "Concourse",startup,2,0,0,,https://matrixx-hiring-signals.pages.dev/companies/concourse/
 "digi",startup,2,0,1,,https://matrixx-hiring-signals.pages.dev/companies/digi/
+"Elyos AI",startup,2,0,0,,https://matrixx-hiring-signals.pages.dev/companies/elyos-ai/
 "Escape",startup,2,0,0,,https://matrixx-hiring-signals.pages.dev/companies/escape/
 "F2",startup,2,0,0,228750,https://matrixx-hiring-signals.pages.dev/companies/f2/
 "FamPay",startup,2,0,0,,https://matrixx-hiring-signals.pages.dev/companies/fampay/
+"Fleek",startup,2,0,0,,https://matrixx-hiring-signals.pages.dev/companies/fleek/
 "FleetWorks",startup,2,0,0,220000,https://matrixx-hiring-signals.pages.dev/companies/fleetworks/
 "Greenboard",startup,2,0,0,197500,https://matrixx-hiring-signals.pages.dev/companies/greenboard/
 "Handoff",startup,2,0,0,,https://matrixx-hiring-signals.pages.dev/companies/handoff/
@@ -282,12 +281,8 @@ company,segment,open_engineering_roles,new_this_week,remote_roles,median_usd,pro
 "Hyperbound",startup,2,0,0,245000,https://matrixx-hiring-signals.pages.dev/companies/hyperbound/
 "Invert",startup,2,0,2,,https://matrixx-hiring-signals.pages.dev/companies/invert/
 "JITX",startup,2,0,0,200000,https://matrixx-hiring-signals.pages.dev/companies/jitx/
-"Just Appraised",startup,2,0,2,,https://matrixx-hiring-signals.pages.dev/companies/just-appraised/
 "Kombo",startup,2,0,0,,https://matrixx-hiring-signals.pages.dev/companies/kombo/
-"Lattice",enterprise,2,0,2,211000,https://matrixx-hiring-signals.pages.dev/companies/lattice/
 "MedMe Health",startup,2,0,2,,https://matrixx-hiring-signals.pages.dev/companies/medme-health/
-"Modern Treasury",startup,2,0,2,198500,https://matrixx-hiring-signals.pages.dev/companies/modern-treasury/
-"N26",enterprise,2,0,0,,https://matrixx-hiring-signals.pages.dev/companies/n26/
 "Nomic Bio",startup,2,0,1,104000,https://matrixx-hiring-signals.pages.dev/companies/nomic-bio/
 "Nova Credit",startup,2,0,2,218800,https://matrixx-hiring-signals.pages.dev/companies/nova-credit/
 "Oneleet",startup,2,0,2,167500,https://matrixx-hiring-signals.pages.dev/companies/oneleet/
@@ -295,17 +290,16 @@ company,segment,open_engineering_roles,new_this_week,remote_roles,median_usd,pro
 "Quicknode",startup,2,0,2,192500,https://matrixx-hiring-signals.pages.dev/companies/quicknode/
 "Qventus",startup,2,0,2,140000,https://matrixx-hiring-signals.pages.dev/companies/qventus/
 "Rally",startup,2,0,2,195000,https://matrixx-hiring-signals.pages.dev/companies/rally/
-"Recall.ai",startup,2,0,0,240000,https://matrixx-hiring-signals.pages.dev/companies/recall-ai/
 "Remi",startup,2,0,0,,https://matrixx-hiring-signals.pages.dev/companies/remi/
-"Sieve",startup,2,0,0,218750,https://matrixx-hiring-signals.pages.dev/companies/sieve/
+"Sieve",startup,2,0,0,200000,https://matrixx-hiring-signals.pages.dev/companies/sieve/
 "Snappr",startup,2,0,0,80000,https://matrixx-hiring-signals.pages.dev/companies/snappr/
 "SOUNDBOKS",startup,2,0,0,,https://matrixx-hiring-signals.pages.dev/companies/soundboks/
 "Spade",startup,2,0,1,185000,https://matrixx-hiring-signals.pages.dev/companies/spade/
 "Swayable",startup,2,0,2,212500,https://matrixx-hiring-signals.pages.dev/companies/swayable/
 "Turion Space",startup,2,0,0,218750,https://matrixx-hiring-signals.pages.dev/companies/turion-space/
 "Vori",startup,2,0,0,,https://matrixx-hiring-signals.pages.dev/companies/vori/
-"Zapier",enterprise,2,0,2,217700,https://matrixx-hiring-signals.pages.dev/companies/zapier/
 "Accord",startup,1,0,0,197500,https://matrixx-hiring-signals.pages.dev/companies/accord/
+"Albedo",startup,1,0,0,173103,https://matrixx-hiring-signals.pages.dev/companies/albedo/
 "Anthrogen",startup,1,0,0,265000,https://matrixx-hiring-signals.pages.dev/companies/anthrogen/
 "Artie",startup,1,0,0,200000,https://matrixx-hiring-signals.pages.dev/companies/artie/
 "Artisan",startup,1,0,0,287500,https://matrixx-hiring-signals.pages.dev/companies/artisan/
@@ -318,57 +312,50 @@ company,segment,open_engineering_roles,new_this_week,remote_roles,median_usd,pro
 "Canary Technologies",startup,1,0,1,,https://matrixx-hiring-signals.pages.dev/companies/canary-technologies/
 "CarbonChain",startup,1,0,0,,https://matrixx-hiring-signals.pages.dev/companies/carbonchain/
 "ClassDojo",startup,1,0,1,210750,https://matrixx-hiring-signals.pages.dev/companies/classdojo/
+"Cockroach Labs",enterprise,1,0,1,152550,https://matrixx-hiring-signals.pages.dev/companies/cockroach-labs/
 "Codes Health",startup,1,0,0,230000,https://matrixx-hiring-signals.pages.dev/companies/codes-health/
 "CoinTracker",startup,1,0,1,174013,https://matrixx-hiring-signals.pages.dev/companies/cointracker/
 "Culture Amp",enterprise,1,0,0,,https://matrixx-hiring-signals.pages.dev/companies/culture-amp/
-"Decoda Health",startup,1,0,0,,https://matrixx-hiring-signals.pages.dev/companies/decoda-health/
 "Duffel",startup,1,0,0,,https://matrixx-hiring-signals.pages.dev/companies/duffel/
 "Electric Air",startup,1,0,1,160000,https://matrixx-hiring-signals.pages.dev/companies/electric-air/
 "Ember",startup,1,0,0,160000,https://matrixx-hiring-signals.pages.dev/companies/ember/
 "FINNY AI",startup,1,0,0,190000,https://matrixx-hiring-signals.pages.dev/companies/finny-ai/
 "FlutterFlow",startup,1,0,1,,https://matrixx-hiring-signals.pages.dev/companies/flutterflow/
 "Fortuna Health",startup,1,0,0,210000,https://matrixx-hiring-signals.pages.dev/companies/fortuna-health/
+"Fours",startup,1,0,0,,https://matrixx-hiring-signals.pages.dev/companies/fours/
 "Freshpaint",startup,1,0,1,132500,https://matrixx-hiring-signals.pages.dev/companies/freshpaint/
+"Gemini",enterprise,1,0,1,204000,https://matrixx-hiring-signals.pages.dev/companies/gemini/
 "GovDash",startup,1,0,0,180000,https://matrixx-hiring-signals.pages.dev/companies/govdash/
-"GovEagle",startup,1,0,0,190000,https://matrixx-hiring-signals.pages.dev/companies/goveagle/
 "Healthtech 1",startup,1,0,0,,https://matrixx-hiring-signals.pages.dev/companies/healthtech-1/
 "HockeyStack",startup,1,0,0,200000,https://matrixx-hiring-signals.pages.dev/companies/hockeystack/
 "InfluxData",startup,1,0,1,,https://matrixx-hiring-signals.pages.dev/companies/influxdata/
 "Inscribe",startup,1,0,0,,https://matrixx-hiring-signals.pages.dev/companies/inscribe/
 "Junction",startup,1,0,1,,https://matrixx-hiring-signals.pages.dev/companies/junction/
-"Kivo Health",startup,1,0,0,195000,https://matrixx-hiring-signals.pages.dev/companies/kivo-health/
 "Kodex",startup,1,0,1,155000,https://matrixx-hiring-signals.pages.dev/companies/kodex/
 "Laminar",startup,1,0,1,,https://matrixx-hiring-signals.pages.dev/companies/laminar/
 "Legalist",startup,1,0,1,,https://matrixx-hiring-signals.pages.dev/companies/legalist/
 "Letter AI",startup,1,0,0,185000,https://matrixx-hiring-signals.pages.dev/companies/letter-ai/
 "Lightdash",startup,1,0,0,,https://matrixx-hiring-signals.pages.dev/companies/lightdash/
-"LineLeap",startup,1,0,1,,https://matrixx-hiring-signals.pages.dev/companies/lineleap/
 "Modern Health",startup,1,0,1,174850,https://matrixx-hiring-signals.pages.dev/companies/modern-health/
+"Modern Treasury",startup,1,0,1,180000,https://matrixx-hiring-signals.pages.dev/companies/modern-treasury/
 "Mutiny",startup,1,0,0,,https://matrixx-hiring-signals.pages.dev/companies/mutiny/
 "Mytos",startup,1,0,0,,https://matrixx-hiring-signals.pages.dev/companies/mytos/
 "Notabene",startup,1,0,1,,https://matrixx-hiring-signals.pages.dev/companies/notabene/
-"Odeko",startup,1,0,0,,https://matrixx-hiring-signals.pages.dev/companies/odeko/
 "OneSchema",startup,1,0,0,,https://matrixx-hiring-signals.pages.dev/companies/oneschema/
 "Ophelia",startup,1,0,0,175000,https://matrixx-hiring-signals.pages.dev/companies/ophelia/
 "Pair Team",startup,1,0,1,237500,https://matrixx-hiring-signals.pages.dev/companies/pair-team/
-"PermitFlow",startup,1,0,0,275000,https://matrixx-hiring-signals.pages.dev/companies/permitflow/
-"Pirros",startup,1,0,0,,https://matrixx-hiring-signals.pages.dev/companies/pirros/
-"PlanetScale",enterprise,1,0,1,195000,https://matrixx-hiring-signals.pages.dev/companies/planetscale/
-"Popl",startup,1,0,1,160000,https://matrixx-hiring-signals.pages.dev/companies/popl/
+"PermitFlow",startup,1,0,1,275000,https://matrixx-hiring-signals.pages.dev/companies/permitflow/
 "PostEra",startup,1,0,1,,https://matrixx-hiring-signals.pages.dev/companies/postera/
 "Postscript",startup,1,0,1,197500,https://matrixx-hiring-signals.pages.dev/companies/postscript/
 "RADAR",startup,1,0,0,211000,https://matrixx-hiring-signals.pages.dev/companies/radar/
 "Recidiviz",startup,1,0,1,139050,https://matrixx-hiring-signals.pages.dev/companies/recidiviz/
-"Reflex",startup,1,0,0,,https://matrixx-hiring-signals.pages.dev/companies/reflex/
 "Replo",startup,1,0,0,265000,https://matrixx-hiring-signals.pages.dev/companies/replo/
-"Sendbird",startup,1,0,0,,https://matrixx-hiring-signals.pages.dev/companies/sendbird/
+"Serif Health",startup,1,0,1,180000,https://matrixx-hiring-signals.pages.dev/companies/serif-health/
 "SnapMagic",startup,1,0,0,207500,https://matrixx-hiring-signals.pages.dev/companies/snapmagic/
 "Spur (Ashby)",startup,1,0,0,210000,https://matrixx-hiring-signals.pages.dev/companies/spur-ashby-2/
 "Sully",startup,1,0,0,,https://matrixx-hiring-signals.pages.dev/companies/sully/
-"Tempo",startup,1,0,0,132500,https://matrixx-hiring-signals.pages.dev/companies/tempo/
 "Topline Pro",startup,1,0,0,,https://matrixx-hiring-signals.pages.dev/companies/topline-pro/
 "Tovala",startup,1,0,0,175000,https://matrixx-hiring-signals.pages.dev/companies/tovala/
 "Trayd",startup,1,0,0,197500,https://matrixx-hiring-signals.pages.dev/companies/trayd/
 "Wonderly",startup,1,0,1,337500,https://matrixx-hiring-signals.pages.dev/companies/wonderly/
-"Xendit",startup,1,0,0,,https://matrixx-hiring-signals.pages.dev/companies/xendit/
 "Zippi",startup,1,0,1,,https://matrixx-hiring-signals.pages.dev/companies/zippi/
