@@ -20,47 +20,47 @@ configs:
 
 # Weekly engineering hiring data
 
-Free weekly data on who is hiring software engineers: open roles, new roles in the last 7 days and published pay. It covers 358 tech companies and YC startups with open engineering roles. Built from public career pages (Greenhouse, Lever, Ashby, Workday and 9 other applicant tracking systems) by [Matrixx Hiring Signals](https://matrixx-hiring-signals.pages.dev/?utm_source=github&utm_medium=referral&utm_campaign=dataset). Updated every Monday.
+Free weekly data on who is hiring software engineers: open roles, new roles in the last 7 days and published pay. It covers 352 tech companies and YC startups with open engineering roles. Built from public career pages (Greenhouse, Lever, Ashby, Workday and 9 other applicant tracking systems) by [Hiring Signals](https://matrixx-hiring-signals.pages.dev/?utm_source=github&utm_medium=referral&utm_campaign=dataset) from Torvus Labs. Updated every Monday.
 
-## This week (2026-12-14)
+## This week (2026-12-21)
 
 | Metric | Value |
 |---|---|
-| Open engineering roles | 5,923 |
-| New roles, last 7 days | 344 |
-| Companies hiring this week | 90 |
-| Roles open 30+ days | 3,089 |
-| Roles open 90+ days | 1,117 |
-| Median published pay | $227k |
+| Open engineering roles | 5,642 |
+| New roles, last 7 days | 338 |
+| Companies hiring this week | 99 |
+| Roles open 30+ days | 3,055 |
+| Roles open 90+ days | 1,130 |
+| Median published pay | $230k |
 
 ### Startups opening the most engineering roles
 
 | Startup | New roles | Open roles |
 |---|---:|---:|
-| [PointOne](https://matrixx-hiring-signals.pages.dev/companies/pointone/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 5 | 6 |
-| [voize](https://matrixx-hiring-signals.pages.dev/companies/voize/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 4 | 11 |
-| [Athelas](https://matrixx-hiring-signals.pages.dev/companies/athelas/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 3 | 26 |
-| [Quindar](https://matrixx-hiring-signals.pages.dev/companies/quindar/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 3 | 12 |
-| [Tennr](https://matrixx-hiring-signals.pages.dev/companies/tennr/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 3 | 12 |
-| [Tamarind Bio](https://matrixx-hiring-signals.pages.dev/companies/tamarind-bio/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 3 | 4 |
-| [FleetWorks](https://matrixx-hiring-signals.pages.dev/companies/fleetworks/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 3 | 3 |
-| [ARQ](https://matrixx-hiring-signals.pages.dev/companies/arq/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 2 | 18 |
-| [Checkr](https://matrixx-hiring-signals.pages.dev/companies/checkr/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 2 | 6 |
-| [Datafold](https://matrixx-hiring-signals.pages.dev/companies/datafold/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 2 | 2 |
+| [AssemblyAI](https://matrixx-hiring-signals.pages.dev/companies/assemblyai/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 4 | 12 |
+| [Alpaca](https://matrixx-hiring-signals.pages.dev/companies/alpaca/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 3 | 34 |
+| [HappyRobot](https://matrixx-hiring-signals.pages.dev/companies/happyrobot/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 3 | 23 |
+| [Quindar](https://matrixx-hiring-signals.pages.dev/companies/quindar/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 3 | 11 |
+| [Multiply Labs](https://matrixx-hiring-signals.pages.dev/companies/multiply-labs/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 3 | 10 |
+| [Legora](https://matrixx-hiring-signals.pages.dev/companies/legora/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 2 | 44 |
+| [Overview](https://matrixx-hiring-signals.pages.dev/companies/overview/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 2 | 26 |
+| [May Mobility](https://matrixx-hiring-signals.pages.dev/companies/may-mobility/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 2 | 17 |
+| [Tennr](https://matrixx-hiring-signals.pages.dev/companies/tennr/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 2 | 13 |
+| [Outset](https://matrixx-hiring-signals.pages.dev/companies/outset/?utm_source=github&utm_medium=referral&utm_campaign=dataset) | 2 | 4 |
 
 ### Median pay by role family
 
 | Role family | Median | Published ranges |
 |---|---:|---:|
-| Infra / platform / SRE | $214k | 724 |
-| ML / AI | $260k | 638 |
-| Engineering management | $271k | 260 |
-| Security | $231k | 248 |
-| Backend | $215k | 243 |
-| Data | $225k | 164 |
-| Full-stack | $210k | 153 |
-| Mobile | $252k | 66 |
-| Frontend | $220k | 53 |
+| Infra / platform / SRE | $215k | 707 |
+| ML / AI | $263k | 632 |
+| Engineering management | $271k | 251 |
+| Security | $233k | 245 |
+| Backend | $215k | 231 |
+| Data | $226k | 155 |
+| Full-stack | $211k | 144 |
+| Mobile | $245k | 64 |
+| Frontend | $215k | 45 |
 
 ## Files
 
@@ -81,7 +81,7 @@ Full method: https://matrixx-hiring-signals.pages.dev/methodology.html
 
 ## License and citation
 
-CC BY 4.0. Credit "Matrixx Hiring Signals" with a link to https://matrixx-hiring-signals.pages.dev/data/.
+CC BY 4.0. Credit "Hiring Signals by Torvus Labs" with a link to https://matrixx-hiring-signals.pages.dev/data/.
 
 Free tools on the same data:
 - [Salary benchmark](https://matrixx-hiring-signals.pages.dev/tools/salary-benchmark/?utm_source=github&utm_medium=referral&utm_campaign=dataset)
